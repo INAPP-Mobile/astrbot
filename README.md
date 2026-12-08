@@ -2,6 +2,10 @@
 
 [![Deploy to Railway](https://railway.app/button.svg)](https://railway.com/deploy/astrbot-1)
 
+![AstrBot WebUI](assets/screenshot.webp)
+
+*Screenshot from the upstream AstrBot project.*
+
 AstrBot is an open-source AI agent assistant and chatbot platform that supports multiple messaging platforms, LLM providers, and plugin extensions. Deploy a self-hosted instance on Railway in one click.
 
 # Deploy and Host AstrBot
