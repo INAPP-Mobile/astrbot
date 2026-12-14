@@ -1,6 +1,6 @@
 # AstrBot — AI Agent Assistant & Chatbot Platform
 # https://github.com/AstrBotDevs/AstrBot
-FROM soulter/astrbot:v4.29.4
+FROM soulter/astrbot:v4.30.4@sha256:1817dcfcb89298feb7372c1e0727f55156d2ac05161811df38e009465eb91b3d
 
 # Railway healthcheck: root serves the FastAPI WebUI
 HEALTHCHECK --interval=30s --timeout=10s --start-period=60s --retries=5 \
